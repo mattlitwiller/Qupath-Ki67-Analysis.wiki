@@ -12,3 +12,22 @@ This project aims to enhance the quality of immunohistochemistry (IHC) testing t
 
 The primary goal for this study was to improve reproducibility and reliability of IHC assessments for Ki-67 control tissue, where the accurate assessment is essential for grading and prognostication.
 
+
+# Abbreviations
+
+
+| Abbreviation | Definition                          |
+|--------------|--------------------------------------|
+| AI           | Artificial Intelligence              |
+| COCO         | Common Objects in Context            |
+| DAB          | Diaminobenzidine                     |
+| DZ           | Dark Zone                            |
+| GC           | Germinal Center                      |
+| GLEN         | Glen Hospital                        |
+| H&E          | Hematoxylin and Eosin                |
+| IHC          | Immunohistochemistry                 |
+| JGH          | Jewish General Hospital              |
+| LZ           | Light Zone                           |
+| YOLO         | You Only Look Once                   |
+| WSI          | Whole Slide Image / Whole Slide Imaging |
+
