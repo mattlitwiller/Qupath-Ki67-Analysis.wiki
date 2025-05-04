@@ -1,3 +1,5 @@
+# YOLO Predictions
+
 The YOLO library used to train our custom models allows us to assess the quality of the trained models with a variety of metrics. The version of YOLO selected for this project performs segmentation in addition to object detection. One interesting metric is "Segmentation (Mask F1 score)", where YOLO helps quantify the optimal confidence values in order to strike a good balance between confidence and recall values, where a value 
 Figures 6.1-6.3 show the relationship between the confidence threshold and the F1 score for the mask predictions of all models. It shows the threshold around 0.327 gives the best trade-off between precision and recall, leading to the highest F1 score (0.75) for the mask predictions.
 
@@ -76,7 +78,7 @@ Figure 10.3: LZ & DZ Annotation Predictions on Ki-67 Slide
 
 Figure 10.4: Tonsil & Appendix Annotation Predictions on Ki-67 Slide
 
-Cell Segmentation
+# Cell Segmentation
 Figures 11.1-11.2 show one example result of cell segmentation with InstanSeg, and cell classification performed with a Groovy script on the InstanSeg-detected cells. The positive cells were classified in red and negative cells in blue.
 
 ![image6](https://github.com/user-attachments/assets/835021d4-3e03-4646-886a-5e5f3699ca97)
@@ -88,7 +90,8 @@ Figure 11.1: Zoomed-Out Reference Image
 
 Figure 11.2: Zoomed-In GC & Mantle Cell Classification - Outlined (left) vs. Filled (right)
 
-Cell Data
+# Cell Data
+
 Figure 12 shows the DAB value average for each slide in the dataset provided by both hospitals. Each point represents one slide. Each slide is represented at most three times: once for the LZ region, and once for the DZ region, and once for the mantle region. 
 Figure 13 shows the cell positivity within each region in a slide, using a DAB threshold of 0.15. In a similar fashion to figure 12, each point represents one slide. 
 
