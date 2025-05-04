@@ -5,3 +5,10 @@ This wiki documents the implementation and results that led to the development o
 See [HERE] for report.
 
 Navigate the wiki pages for a detailed breakdown.
+
+# Abstract
+
+This project aims to enhance the quality of immunohistochemistry (IHC) testing through the integration of digital pathology and artificial intelligence (AI) tools. We employed Whole Slide Imaging (WSI) to digitize pathology slides and use AI for precise cell detection and analysis. InstanSeg was leveraged within the QuPath tool for cell detection, while YOLOv11 was utilized for detection of germinal center (GC) regions within Ki-67 IHC slides. QuPath was used for cell classification to extract quantitative cell nuclei optical density data for two hospital datasets. The study involved scanning a large number of Ki-67-stained archival slides to ensure robust model performance.
+
+The primary goal for this study was to improve reproducibility and reliability of IHC assessments for Ki-67 control tissue, where the accurate assessment is essential for grading and prognostication.
+
