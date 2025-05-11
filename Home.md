@@ -1,14 +1,10 @@
-Welcome to the Qupath-Ki67-Analysis wiki!
-
-This wiki documents the implementation and results that led to the development of the Ki-67 extension.
-
-See [HERE] for report.
-
-Navigate the wiki pages for a detailed breakdown.
-
 # Enhancing Immunohistochemistry Testing Using Digital Pathology and AI
 
 ### Steven Wen, Matthew Litwiller, Dr. Pierre-Olivier Fiset, Dr. Ajay Rajaram, Alfred Cuellar, André Lametti
+
+_See [HERE] for report_
+
+_Navigate the wiki pages for a detailed breakdown._
 
 # Abstract
 
@@ -34,4 +30,3 @@ The primary goal for this study was to improve reproducibility and reliability o
 | LZ           | Light Zone                           |
 | YOLO         | You Only Look Once                   |
 | WSI          | Whole Slide Image / Whole Slide Imaging |
-
