@@ -2,8 +2,6 @@
 
 ### Steven Wen, Matthew Litwiller, Dr. Pierre-Olivier Fiset, Dr. Ajay Rajaram, Alfred Cuellar, André Lametti, David Dai
 
-_See [here](https://docs.google.com/document/d/1mdp0BECbFSQCD9VXx89qvEOC4cgfz8Gnc5Q0u7UypIk/edit?usp=sharing) for report. The report contains a more concise version of the project wiki._
-
 _Navigate the wiki pages for a detailed breakdown._
 
 # Abstract
@@ -31,3 +29,6 @@ The primary goal for this study was to improve reproducibility and reliability o
 | SD           | Standard Deviation                   |
 | YOLO         | You Only Look Once                   |
 | WSI          | Whole Slide Image / Whole Slide Imaging |
+
+# Report Link
+_See [here](https://docs.google.com/document/d/1mdp0BECbFSQCD9VXx89qvEOC4cgfz8Gnc5Q0u7UypIk/edit?usp=sharing) for report. The report contains a more concise version of the project wiki._
