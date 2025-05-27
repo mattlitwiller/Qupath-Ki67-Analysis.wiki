@@ -189,3 +189,7 @@ Note: if scripting, ensure folders "measurements" and "positivity" exist, as exp
 ### 12 - Display Cell DAB Data (local)
 
 Data can then be processed in R or other languages.
+
+# Appendix 3
+
+PDL1: A protein that acts as a kind of “brake” to keep the body’s immune responses under control. When PD-L1 binds to another protein called PD-1 (a protein found on T cells), it keeps T cells from killing the PD-L1-containing cells, including the cancer cells.
