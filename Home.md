@@ -28,5 +28,6 @@ The primary goal for this study was to improve reproducibility and reliability o
 | IHC          | Immunohistochemistry                 |
 | JGH          | Jewish General Hospital              |
 | LZ           | Light Zone                           |
+| SD           | Standard Deviation                   |
 | YOLO         | You Only Look Once                   |
 | WSI          | Whole Slide Image / Whole Slide Imaging |
