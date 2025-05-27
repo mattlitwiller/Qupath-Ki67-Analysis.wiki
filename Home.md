@@ -1,6 +1,6 @@
 # Enhancing Immunohistochemistry Testing Using Digital Pathology and AI
 
-### Steven Wen, Matthew Litwiller, Dr. Pierre-Olivier Fiset, Dr. Ajay Rajaram, Alfred Cuellar, André Lametti
+### Steven Wen, Matthew Litwiller, Dr. Pierre-Olivier Fiset, Dr. Ajay Rajaram, Alfred Cuellar, André Lametti, David Dai
 
 _See [HERE] for report_
 
